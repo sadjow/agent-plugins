@@ -1,0 +1,8 @@
+{
+  "name": "personal-context",
+  "version": "1.0.67",
+  "description": "Resume a session or understand a pull request at a high level.",
+  "author": {
+    "name": "sadjow"
+  }
+}

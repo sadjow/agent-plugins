@@ -1,0 +1,24 @@
+{
+  "name": "sadjow-plugins",
+  "description": "Optional workflows for development, communication and web quality.",
+  "owner": {
+    "name": "sadjow"
+  },
+  "plugins": [
+    {
+      "name": "personal-context",
+      "description": "Resume a session or understand a pull request at a high level.",
+      "source": "./plugins/personal-context"
+    },
+    {
+      "name": "personal-writing",
+      "description": "Ask explicitly for feedback on wording, explanations or leadership communication.",
+      "source": "./plugins/personal-writing"
+    },
+    {
+      "name": "web-quality",
+      "description": "Build and test accessible interfaces that stay usable during asynchronous updates.",
+      "source": "./plugins/web-quality"
+    }
+  ]
+}
