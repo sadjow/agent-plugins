@@ -20,16 +20,17 @@ claude plugin install personal-context@sadjow-plugins
 ```
 
 For a client with ZIP import, download one [plugin archive](https://github.com/sadjow/agent-plugins/releases/latest).
-Individual skills and the [selection](https://github.com/sadjow/skills/tree/6b216bdb9e4c2b3125323de5819c7013cacbe955)
+Individual skills and the [selection](https://github.com/sadjow/skills/tree/b20289a3aa150a7bd82262dfc9435cb681814214)
 live in the source repository. Avoid installing the same skill twice.
 
 Automatic skills can be selected by the client. Invoke manual skills explicitly.
 
 ## personal-context
 
-Resume a session or understand a pull request at a high level.
+Resume a session, coordinate a project's workstreams or understand a pull request at a high level.
 
 - [next-step](plugins/personal-context/skills/next-step/SKILL.md) (auto)
+- [project-workstream-coordination](plugins/personal-context/skills/project-workstream-coordination/SKILL.md) (auto)
 - [explain-pr-at-high-level](plugins/personal-context/skills/explain-pr-at-high-level/SKILL.md) (auto)
 
 ## personal-writing

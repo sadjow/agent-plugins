@@ -1,6 +1,6 @@
 {
   "name": "web-quality",
-  "version": "1.0.67",
+  "version": "1.0.68",
   "description": "Build and test accessible interfaces that stay usable during asynchronous updates.",
   "author": {
     "name": "sadjow"

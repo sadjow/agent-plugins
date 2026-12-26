@@ -1,18 +1,23 @@
 {
   "source": "sadjow/skills",
-  "revision": "6b216bdb9e4c2b3125323de5819c7013cacbe955",
-  "version": "1.0.67",
-  "selection": "602a61d441fa1da914982d46ac528ae5514a135a66f63458080f212c09724899",
+  "revision": "b20289a3aa150a7bd82262dfc9435cb681814214",
+  "version": "1.0.68",
+  "selection": "b7fd226f586b0caf86315807dd25f0f24884d377589871ebffd3c5c31d9880eb",
   "files": {
     "LICENSE": "8c54a1ce69c837ab7d8e4b52c9f44cd4327c5fcfb343100d3a4b4b36240a15b3",
-    "plugins/personal-context/.claude-plugin/plugin.json": "91376bf05f4ed2346504ecfd4232dcef424842e40fa63447007462270ce16105",
+    "plugins/personal-context/.claude-plugin/plugin.json": "2fff605e4c10108327f25b835ad9d8f62522002151a69740bfe9641e27732b38",
     "plugins/personal-context/LICENSE": "8c54a1ce69c837ab7d8e4b52c9f44cd4327c5fcfb343100d3a4b4b36240a15b3",
     "plugins/personal-context/skills/next-step/SKILL.md": "e9171fb630300c4b230f7efb5c3f5bfc8d09c77e087add040df7d8d4913bc234",
     "plugins/personal-context/skills/next-step/agents/openai.yaml": "a57097f143118781145ba89b3d867edbae7b8baef15d47cf8d8997c7b18121eb",
+    "plugins/personal-context/skills/project-workstream-coordination/SKILL.md": "51e9b32c35a29cc42df8e4f8b79d7ca24459f54e0dcb09ed7981d28cb21d9f91",
+    "plugins/personal-context/skills/project-workstream-coordination/agents/openai.yaml": "98d3dc4323090c1e52610944d951e96f7e46eb34c883c3d640fbd49f5075734f",
+    "plugins/personal-context/skills/project-workstream-coordination/references/messages.md": "a52dcd70491e649da01c6995101ab53e2e36bfe9ce3cd2c874362c782a677371",
+    "plugins/personal-context/skills/project-workstream-coordination/references/situations.md": "bb87a40964c2dea87e672a33056ee07cce3250ac112ce3db98952d98099f7788",
+    "plugins/personal-context/skills/project-workstream-coordination/references/t3-code.md": "8d65408585a607ad9cc7b0e8cff785815ccae4383dcf34c1cd2761cc39b247e3",
     "plugins/personal-context/skills/explain-pr-at-high-level/SKILL.md": "ae507cf871cebaaaeb50e1daad4afdf7ce83c89beedf120155cffed6b91ca0c9",
     "plugins/personal-context/skills/explain-pr-at-high-level/agents/openai.yaml": "8575223c0e4dd03c98d0e0e57ef1224ce0b3cef625391a53e6732b64b830e07d",
     "plugins/personal-context/skills/explain-pr-at-high-level/references/sources.md": "59e70ed38ec24099be53af3f976522b322be178438f981d6306a643a10412cac",
-    "plugins/personal-writing/.claude-plugin/plugin.json": "fb1960e82c7ccaace930adf20f82e3c58230669e5828db6761ab114d4fc1a47b",
+    "plugins/personal-writing/.claude-plugin/plugin.json": "f711549acbc27a4a77c4453ab799108572ca16fe732cdc07d69adec9bffc1e10",
     "plugins/personal-writing/LICENSE": "8c54a1ce69c837ab7d8e4b52c9f44cd4327c5fcfb343100d3a4b4b36240a15b3",
     "plugins/personal-writing/skills/make-wording-precise/SKILL.md": "fd6cf5c5f85ef4f5b4e6520764e7e3f83e58c5ff2042ad4b437c1eb1709f6a34",
     "plugins/personal-writing/skills/make-wording-precise/agents/openai.yaml": "e8b5fa29e315bba10eed39e35505ce63e4073ec0eb23e3347b808c8914e4ae7c",
@@ -26,7 +31,7 @@
     "plugins/personal-writing/skills/communicate-as-servant-leader/agents/openai.yaml": "2a18c92859f841cc188721143cba2637a8520ea4ab45f54221030961ab2b5d48",
     "plugins/personal-writing/skills/communicate-as-servant-leader/references/examples.md": "e22b0447ce14d90afdf6b7dd75ccb4965b18ca913d2321ef5bf2870ead4a1cf9",
     "plugins/personal-writing/skills/communicate-as-servant-leader/references/sources.md": "15275111821d5527de6065edea1cc0617295b512b96f53f5854518b8f93dbb24",
-    "plugins/web-quality/.claude-plugin/plugin.json": "0930536304ea6b1efb8d675a3987da69da25aaa08963d43dae35b2427ea4586c",
+    "plugins/web-quality/.claude-plugin/plugin.json": "b6abfc40833fdbbf2126317ea2ca469c441ffc1ec0741698f67bb009d3d88ad6",
     "plugins/web-quality/LICENSE": "8c54a1ce69c837ab7d8e4b52c9f44cd4327c5fcfb343100d3a4b4b36240a15b3",
     "plugins/web-quality/skills/accessible-web-interactions/SKILL.md": "96d1b21eed1a0c71bb0e513ffcbd7cb7e341b783d8df62c5d56193d5662e3ae3",
     "plugins/web-quality/skills/accessible-web-interactions/agents/openai.yaml": "61545008e9eae19dcfaecff1bae75b538d6720b467a9a9953f32c575afd07472",
@@ -44,7 +49,7 @@
     "plugins/web-quality/skills/playwright-reactive-ux-testing/references/execution-topology-and-data-isolation.md": "fe41d39ce0456a45e61de5c8c2c233039bb6a280f80bef7950157003115385e6",
     "plugins/web-quality/skills/playwright-reactive-ux-testing/references/gesture-and-connection-testing.md": "dcbf715378d7bd36e480cb611d8e46fc1255fc7b7f2ba91eedc11f0598b975e3",
     "plugins/web-quality/skills/playwright-reactive-ux-testing/references/reactive-state-matrix.md": "28353653779e9d9eddf94c4d5d9b8568999433216f8e2fc06ade21b6b0322161",
-    "README.md": "abb03bbcb87b75758f87833dc5231dc28f0ff10791ddc5a9d932dd515f6118b0",
-    ".claude-plugin/marketplace.json": "ac1dea43d0f0edf359d8aad6c55b89f130e6a94833b4030f0245a235757fb39c"
+    "README.md": "2cf26a97617a06fb5a7daae0953c30f000566da4ed96feb2df15745025e0c906",
+    ".claude-plugin/marketplace.json": "59a28de7dbc60d15131f7daba19bd7c440775a5545bd93889675106241691e17"
   }
 }

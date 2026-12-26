@@ -7,7 +7,7 @@
   "plugins": [
     {
       "name": "personal-context",
-      "description": "Resume a session or understand a pull request at a high level.",
+      "description": "Resume a session, coordinate a project's workstreams or understand a pull request at a high level.",
       "source": "./plugins/personal-context"
     },
     {
