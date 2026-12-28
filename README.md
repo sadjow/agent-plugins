@@ -20,7 +20,7 @@ claude plugin install personal-context@sadjow-plugins
 ```
 
 For a client with ZIP import, download one [plugin archive](https://github.com/sadjow/agent-plugins/releases/latest).
-Individual skills and the [selection](https://github.com/sadjow/skills/tree/b20289a3aa150a7bd82262dfc9435cb681814214)
+Individual skills and the [selection](https://github.com/sadjow/skills/tree/978e3b9511092e255784c192901d4d204c53c6e0)
 live in the source repository. Avoid installing the same skill twice.
 
 Automatic skills can be selected by the client. Invoke manual skills explicitly.
